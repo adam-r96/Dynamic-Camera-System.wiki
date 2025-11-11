@@ -1,7 +1,8 @@
 # Camera Configuration
-***
 
 > Change basic camera properties that applies to all camera types.
+
+***
 
 * Camera FOV - Adjusts the field of view of the camera
 * Camera Follow Player Enabled? - Makes the camera always rotate to face the player
