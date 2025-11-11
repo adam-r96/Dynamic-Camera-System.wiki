@@ -45,3 +45,5 @@ Debugging related properties.
 * **Debug Show Camera in Game** - Makes the camera visible in-game.
 * **Debug Shape Colour** - Change the colour of the trigger box and overlay shape.
 * **Debug Solid Overlay?** - Display a solid overlay which can help for placing the trigger box.
+
+***
