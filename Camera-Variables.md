@@ -1,4 +1,6 @@
 # Camera Configuration
+***
+
 > Change basic camera properties that applies to all camera types.
 
 * Camera FOV - Adjusts the field of view of the camera
