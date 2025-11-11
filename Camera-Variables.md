@@ -1,6 +1,6 @@
 # Camera Configuration
 
-> Change basic camera properties that applies to all camera types.
+Change basic camera properties that applies to all camera types.
 
 ***
 
