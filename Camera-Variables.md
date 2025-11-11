@@ -20,3 +20,22 @@ Adjust the camera blending settings. These affect the way the camera transitions
 * **Camera Blend Exponent** - The exponent to use for the smoothing that was chosen.
 * **Camera Blend Lock Outgoing** - Lock camera movement during a transition.
 * **Camera Blend Lock Player Movement During Blend** - Lock player movement during a blend, good if the angle changes significantly and can throw off player movement.
+
+# Spline
+
+Adjust any spline related settings. Along with enabling spline movement.
+
+***
+
+* **Camera Spline Enabled?** - Whether or not spline movement is enabled.
+* **Camera Spline Blend Speed** - The speed at which the camera moves along the spline.
+
+# Debug
+
+Debugging related properties.
+
+***
+
+* **Debug Show Camera in Game** - Makes the camera visible in-game.
+* **Debug Shape Colour** - Change the colour of the trigger box and overlay shape.
+* **Debug Solid Overlay?** - Display a solid overlay which can help for placing the trigger box.
